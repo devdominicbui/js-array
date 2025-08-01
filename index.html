@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Xử lý mảng</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Nhập mảng số nguyên</h1>
+      <div class="input-group">
+        <input type="number" id="numberInput" placeholder="Nhập số nguyên" />
+        <button onclick="themSo()">➕ Thêm số</button>
+      </div>
+      <div id="mangHienTai" class="info-box"></div>
+
+      <!-- Accordion chức năng -->
+      <div class="accordion">
+        <div class="accordion-item">
+          <input type="checkbox" id="acc1" />
+          <label for="acc1">1️⃣ Tổng số dương</label>
+          <div class="content">
+            <button onclick="tongSoDuong()">Tính tổng</button>
+            <p id="ketQua1" class="result-box"></p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <input type="checkbox" id="acc2" /><label for="acc2"
+            >2️⃣ Đếm số dương</label
+          >
+          <div class="content">
+            <button onclick="demSoDuong()">Thực hiện</button>
+            <p id="ketQua2" class="result-box"></p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <input type="checkbox" id="acc3" /><label for="acc3"
+            >3️⃣ Tìm số nhỏ nhất</label
+          >
+          <div class="content">
+            <button onclick="timSoNhoNhat()">Thực hiện</button>
+            <p id="ketQua3" class="result-box"></p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <input type="checkbox" id="acc4" /><label for="acc4"
+            >4️⃣ Tìm số dương nhỏ nhất</label
+          >
+          <div class="content">
+            <button onclick="timSoDuongNhoNhat()">Thực hiện</button>
+            <p id="ketQua4" class="result-box"></p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <input type="checkbox" id="acc5" /><label for="acc5"
+            >5️⃣ Tìm số chẵn cuối cùng</label
+          >
+          <div class="content">
+            <button onclick="timSoChanCuoi()">Thực hiện</button>
+            <p id="ketQua5" class="result-box"></p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <input type="checkbox" id="acc7" /><label for="acc7"
+            >7️⃣ Sắp xếp tăng dần</label
+          >
+          <div class="content">
+            <button onclick="sapXepTangDan()">Thực hiện</button>
+            <p id="ketQua7" class="result-box"></p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <input type="checkbox" id="acc8" /><label for="acc8"
+            >8️⃣ Tìm số nguyên tố đầu tiên</label
+          >
+          <div class="content">
+            <button onclick="timSoNguyenToDau()">Thực hiện</button>
+            <p id="ketQua8" class="result-box"></p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <input type="checkbox" id="acc10" /><label for="acc10"
+            >🔟 So sánh số lượng số âm và dương</label
+          >
+          <div class="content">
+            <button onclick="soSanhAmDuong()">Thực hiện</button>
+            <p id="ketQua10" class="result-box"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
